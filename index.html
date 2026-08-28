@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sumber Makmur — Grosir Terpal, Waring, Paranet &amp; Plastik Pertanian | Jombang</title>
+<meta name="description" content="Grosir terpal (A3 Gajah, A5 Lengkeng, A5 Korea, A8 Badak, A10 Korea), waring, paranet, mulsa, slang drip, slang diesel & plastik tutup di Jombang. Harga eceran & partai transparan. Order mudah via WhatsApp 0813-5962-1888.">
+<style>
+  :root{
+    --navy:#0d2b3a; --navy2:#123a4d; --teal:#0f6e7a;
+    --hijau:#1f9d55; --emas:#e8b23a;
+    --wa:#25d366; --wa-tua:#128c4a;
+    --teks:#1c2a30; --lembut:#5c6d74; --abu:#f4f7f8; --abu2:#e7edee; --garis:#dce4e6;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Segoe UI',system-ui,-apple-system,Arial,sans-serif;color:var(--teks);background:var(--abu);line-height:1.55;font-size:16px;-webkit-text-size-adjust:100%}
+  img{display:block;max-width:100%}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 16px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:700;text-decoration:none;border-radius:11px;padding:13px 18px;font-size:15px;cursor:pointer;border:none;line-height:1;transition:.15s}
+  .btn-wa{background:var(--wa);color:#fff} .btn-wa:active,.btn-wa:hover{background:var(--wa-tua)}
+  .btn-teal{background:var(--teal);color:#fff} .btn-teal:active,.btn-teal:hover{background:var(--navy2)}
+  .btn-emas{background:var(--emas);color:#3a2c00}
+  .eyebrow{color:var(--teal);font-weight:800;letter-spacing:1.5px;text-transform:uppercase;font-size:12px}
+  h2.sec{font-size:25px;font-weight:800;color:var(--navy);margin:4px 0 8px;line-height:1.2}
+  .lead{color:var(--lembut);font-size:15.5px}
+  section{padding:44px 0}
+
+  /* ===== TOP ===== */
+  .announce{background:var(--navy);color:#d3e3e8;font-size:12.5px;text-align:center;padding:8px 14px}
+  header.nav{position:sticky;top:0;z-index:70;background:#fff;box-shadow:0 2px 12px rgba(0,0,0,.08)}
+  header.nav .wrap{display:flex;align-items:center;justify-content:space-between;min-height:62px;gap:10px}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0}
+  .brand .mark{width:38px;height:50px;display:flex;align-items:center;justify-content:center;flex:0 0 38px}
+  .logo-nav{width:100%;height:100%}
+  .logo-ft{width:52px;height:68px;margin:0 auto 10px}
+  .brand b{color:#2166ab}
+  .brand b{font-size:16px;color:#2166ab;font-weight:800;line-height:1.1;display:block;letter-spacing:.3px}
+  .brand span{font-size:10.5px;color:#6b7c83;white-space:nowrap}
+  .nav-cta{display:flex;gap:8px;align-items:center}
+  .cart-btn{position:relative;background:var(--abu);border:1px solid var(--garis);border-radius:10px;width:44px;height:44px;display:flex;align-items:center;justify-content:center;cursor:pointer;font-size:19px}
+  .cart-btn .count{position:absolute;top:-6px;right:-6px;background:var(--hijau);color:#fff;font-size:11px;font-weight:800;min-width:19px;height:19px;border-radius:19px;display:flex;align-items:center;justify-content:center;padding:0 4px}
+
+  /* ===== HERO ===== */
+  .hero{background:linear-gradient(155deg,#0d2b3a 0%,#123a4d 60%,#0f6e7a 135%);color:#fff;padding:36px 0 40px}
+  .hero h1{font-size:27px;line-height:1.2;font-weight:800;margin-bottom:12px}
+  .hero h1 em{color:var(--emas);font-style:normal}
+  .hero p.sub{font-size:15.5px;color:#d7e6ea;margin-bottom:18px;max-width:600px}
+  .hero .cta{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+  .hero .trust{display:flex;gap:8px;flex-wrap:wrap;font-size:12px}
+  .hero .trust span{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:20px;padding:6px 12px;color:#e4eff2;font-weight:600}
+  @media(min-width:700px){.hero h1{font-size:36px}.hero{padding:52px 0}}
+
+  /* ===== STRIP ===== */
+  .strip{background:#fff;border-bottom:1px solid var(--garis)}
+  .strip .wrap{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:16px}
+  .strip .t{display:flex;gap:9px;align-items:center}
+  .strip .t .ic{font-size:21px}
+  .strip .t b{display:block;color:var(--navy);font-size:13.5px;line-height:1.25}
+  .strip .t span{font-size:11.5px;color:var(--lembut)}
+  @media(min-width:760px){.strip .wrap{grid-template-columns:repeat(4,1fr)}}
+
+  /* ===== KATALOG ===== */
+  .katalog{padding-top:36px}
+  .filter{display:flex;gap:8px;overflow-x:auto;padding:14px 0 4px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+  .filter::-webkit-scrollbar{display:none}
+  .filter button{flex:0 0 auto;border:1.5px solid var(--garis);background:#fff;color:var(--navy);font-weight:700;font-size:13.5px;padding:9px 16px;border-radius:30px;cursor:pointer;white-space:nowrap}
+  .filter button.on{background:var(--teal);color:#fff;border-color:var(--teal)}
+  .harga-note{font-size:12.5px;color:var(--lembut);margin-top:8px}
+  .grid{display:grid;grid-template-columns:1fr;gap:16px;margin-top:14px}
+  @media(min-width:620px){.grid{grid-template-columns:1fr 1fr}}
+  @media(min-width:960px){.grid{grid-template-columns:1fr 1fr 1fr}}
+
+  .p-card{background:#fff;border:1px solid var(--garis);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+  .p-card .foto{height:320px;background:#eaeeef;position:relative;cursor:zoom-in}
+  .p-card .foto img{width:100%;height:100%;object-fit:contain}
+  .p-card .foto .ph{width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:52px}
+  .nfoto{position:absolute;bottom:8px;right:8px;background:rgba(13,43,58,.75);color:#fff;font-size:11px;font-weight:700;padding:4px 9px;border-radius:16px}
+  .thumbs{display:flex;gap:6px;overflow-x:auto;padding:8px 10px;background:#fff;border-bottom:1px solid var(--garis);-webkit-overflow-scrolling:touch;scrollbar-width:none}
+  .thumbs::-webkit-scrollbar{display:none}
+  .thumbs img{width:52px;height:52px;object-fit:cover;border-radius:8px;border:2px solid transparent;cursor:pointer;flex:0 0 auto}
+  .thumbs img.on{border-color:var(--teal)}
+  .p-card .body{padding:14px 14px 16px;display:flex;flex-direction:column;flex:1}
+  .p-card h3{font-size:17.5px;color:var(--navy);margin-bottom:3px}
+  .p-card .desc{font-size:13px;color:var(--lembut);margin-bottom:10px}
+  .axrow{margin-bottom:10px}
+  .axlab{display:block;font-size:10.5px;font-weight:800;color:var(--lembut);text-transform:uppercase;letter-spacing:.6px;margin-bottom:6px}
+  .chips{display:flex;flex-wrap:wrap;gap:6px}
+  .vchip{border:1.5px solid var(--garis);background:#fff;color:var(--navy);font-weight:700;font-size:13.5px;padding:10px 14px;border-radius:10px;cursor:pointer;font-family:inherit;line-height:1;min-width:46px}
+  .vchip.on{background:var(--teal);color:#fff;border-color:var(--teal)}
+  .vchip.off{opacity:.32;cursor:not-allowed;text-decoration:line-through}
+  .axpick{background:var(--abu);border:1px solid var(--garis);border-radius:11px;padding:11px 12px 4px;margin-bottom:10px}
+  .axnow{font-size:12.5px;color:var(--navy);font-weight:800;background:#fff;border:1px solid var(--garis);border-radius:8px;padding:8px 10px;margin-bottom:10px}
+  .axnow span{color:var(--lembut);font-weight:600}
+  .p-card select{width:100%;padding:11px 10px;border:1.5px solid var(--garis);border-radius:9px;font-size:14px;font-family:inherit;background:#fff;margin-bottom:10px}
+  .harga-row{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:4px}
+  .h-ecer{font-size:19px;font-weight:800;color:var(--navy)}
+  .h-ecer small{font-size:11px;color:var(--lembut);font-weight:600;display:block;line-height:1}
+  .h-partai{background:#e7f6ec;color:var(--hijau);border:1px solid #bfe6cd;font-size:12.5px;font-weight:800;padding:6px 10px;border-radius:8px;line-height:1.2}
+  .h-partai small{display:block;font-size:10px;font-weight:600;color:#4d8a63}
+  .p-card .row{margin-top:auto;display:flex;gap:8px;align-items:center;padding-top:10px}
+  .qty{display:flex;align-items:center;border:1.5px solid var(--garis);border-radius:9px;overflow:hidden;flex:0 0 auto}
+  .qty button{width:36px;height:42px;border:none;background:var(--abu);font-size:18px;cursor:pointer;color:var(--navy)}
+  .qty input{width:36px;height:42px;border:none;text-align:center;font-size:15px;font-weight:700;font-family:inherit}
+  .add{flex:1}
+
+  /* ===== PANDUAN ===== */
+  .panduan{background:linear-gradient(150deg,#123a4d,#0f6e7a);color:#fff}
+  .panduan h2.sec{color:#fff}
+  .panduan .lead{color:#c9e3e8}
+  .rumus{background:rgba(255,255,255,.14);border-radius:12px;padding:13px 15px;font-size:13.5px;margin-top:16px;color:#eaf6f8;line-height:1.75}
+  .rumus code{background:rgba(0,0,0,.28);padding:3px 8px;border-radius:6px;color:#ffe08a;font-weight:800;font-family:inherit}
+  .pbox{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:16px;margin-top:14px}
+  .pbox h3{font-size:16.5px;margin-bottom:3px;color:#fff}
+  .pbox .psub{font-size:12.5px;color:#bfdde3;margin-bottom:12px}
+  .ptab{width:100%;border-collapse:collapse;font-size:13.5px}
+  .ptab th{text-align:left;font-size:10.5px;text-transform:uppercase;letter-spacing:.6px;color:#9fc9d1;padding:0 8px 8px 0;font-weight:800;border-bottom:1px solid rgba(255,255,255,.2)}
+  .ptab td{padding:10px 8px 10px 0;border-bottom:1px solid rgba(255,255,255,.1);vertical-align:top;color:#e8f4f6}
+  .ptab tr:last-child td{border-bottom:none}
+  .ptab .kode{font-weight:800;color:#fff;white-space:nowrap}
+  .ptab .mm{font-weight:400;font-size:11.5px;color:#9fc9d1}
+  .chip{display:inline-block;font-size:10px;font-weight:800;padding:3px 8px;border-radius:20px;white-space:nowrap}
+  .c-tipis{background:#fde9c9;color:#7a4b00}
+  .c-sedang{background:#cfe8ff;color:#0b4a75}
+  .c-tebal{background:#d5f3df;color:#14663b}
+  .gimg{width:64px;height:64px;object-fit:cover;border-radius:9px;border:1.5px solid rgba(255,255,255,.4);cursor:zoom-in;display:block;margin-bottom:7px;background:rgba(255,255,255,.08)}
+  .gcap{font-size:9.5px;color:#9fc9d1;font-weight:700;letter-spacing:.3px;text-transform:uppercase;margin-bottom:9px;display:block}
+  @media(min-width:760px){.pgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}}
+
+  /* ===== CARA BELI ===== */
+  .skema{background:#fff}
+  .skema .cards{display:grid;grid-template-columns:1fr;gap:14px;margin-top:20px}
+  @media(min-width:760px){.skema .cards{grid-template-columns:repeat(3,1fr)}}
+  .skema .k{border:1px solid var(--garis);border-radius:14px;padding:20px;position:relative;background:#fff}
+  .skema .k.utama{border:2px solid var(--wa)}
+  .skema .k.utama:before{content:"PALING MUDAH";position:absolute;top:-11px;left:18px;background:var(--wa);color:#fff;font-size:10px;font-weight:800;letter-spacing:1px;padding:4px 11px;border-radius:20px}
+  .skema .k .n{font-size:26px;margin-bottom:6px}
+  .skema .k h3{font-size:16.5px;color:var(--navy);margin-bottom:5px}
+  .skema .k p{font-size:13.5px;color:var(--lembut);margin-bottom:12px}
+
+  /* ===== FAQ ===== */
+  .faq details{background:#fff;border:1px solid var(--garis);border-radius:12px;margin-bottom:10px;padding:0 16px}
+  .faq summary{cursor:pointer;font-weight:700;color:var(--navy);font-size:14.5px;padding:15px 0;list-style:none;display:flex;justify-content:space-between;gap:10px;align-items:center}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary:after{content:"+";font-size:21px;color:var(--teal);font-weight:400}
+  .faq details[open] summary:after{content:"–"}
+  .faq details p{padding:0 0 15px;color:var(--lembut);font-size:14px}
+
+  /* ===== KONTAK ===== */
+  .kontak{background:#fff}
+  .kontak .baris{display:flex;gap:12px;padding:13px 0;border-bottom:1px solid var(--garis);font-size:14.5px}
+  .kontak .baris:last-of-type{border-bottom:none}
+  .kontak .ic{font-size:21px;flex:0 0 28px;text-align:center}
+  .kontak b{display:block;color:var(--navy);font-size:13px}
+  .kontak a{color:var(--teal);text-decoration:none;font-weight:700}
+  .peta{display:block;text-align:center;margin-top:14px}
+
+  /* ===== FOOTER ===== */
+  footer{background:var(--navy);color:#a9c1c8;font-size:13px;text-align:center;padding:28px 16px 96px}
+  footer b{color:#fff;font-size:15px}
+  footer a{color:var(--emas);text-decoration:none}
+
+  /* ===== CART DRAWER ===== */
+  .overlay{position:fixed;inset:0;background:rgba(6,20,27,.55);z-index:90;opacity:0;visibility:hidden;transition:.2s}
+  .overlay.open{opacity:1;visibility:visible}
+  .drawer{position:fixed;top:0;right:0;height:100%;width:380px;max-width:94vw;background:#fff;z-index:95;transform:translateX(100%);transition:.25s;display:flex;flex-direction:column;box-shadow:-6px 0 26px rgba(0,0,0,.2)}
+  .drawer.open{transform:translateX(0)}
+  .drawer .head{background:var(--navy);color:#fff;padding:16px 18px;display:flex;justify-content:space-between;align-items:center}
+  .drawer .head b{font-size:16px}
+  .drawer .head button{background:none;border:none;color:#fff;font-size:26px;cursor:pointer;line-height:1}
+  .drawer .items{flex:1;overflow-y:auto;padding:12px 18px}
+  .drawer .empty{text-align:center;color:var(--lembut);padding:44px 16px;font-size:14px}
+  .citem{display:flex;gap:10px;padding:12px 0;border-bottom:1px solid var(--garis)}
+  .citem .cinfo{flex:1;min-width:0}
+  .citem b{font-size:13.5px;color:var(--navy);display:block;line-height:1.3}
+  .citem small{color:var(--lembut);font-size:11.5px}
+  .citem .cq{display:flex;align-items:center;gap:7px;margin-top:7px}
+  .citem .cq button{width:27px;height:27px;border:1px solid var(--garis);background:var(--abu);border-radius:6px;cursor:pointer;font-size:14px}
+  .citem .cq span{min-width:20px;text-align:center;font-weight:700;font-size:14px}
+  .citem .rem{background:none;border:none;color:#c0392b;font-size:11.5px;cursor:pointer;margin-top:5px;padding:0}
+  .citem .sub{font-weight:800;color:var(--navy);font-size:13.5px;white-space:nowrap}
+  .drawer .foot{border-top:1px solid var(--garis);padding:14px 18px}
+  .drawer .tot{display:flex;justify-content:space-between;font-size:14px;margin-bottom:4px}
+  .drawer .tot b{color:var(--navy);font-size:18px}
+  .drawer .note{font-size:11px;color:var(--lembut);margin-bottom:10px}
+  .drawer .foot .btn{width:100%;font-size:15px;padding:14px}
+
+  /* ===== WA FAB ===== */
+  .wa-fab{position:fixed;right:14px;bottom:14px;z-index:80;background:var(--wa);color:#fff;padding:13px 17px;border-radius:40px;display:flex;align-items:center;gap:8px;box-shadow:0 6px 18px rgba(37,211,102,.5);text-decoration:none;font-size:14px;font-weight:700}
+  .wa-fab small{display:block;font-size:10px;font-weight:400;opacity:.9}
+  .toast{position:fixed;left:50%;bottom:84px;transform:translateX(-50%) translateY(20px);background:var(--navy);color:#fff;font-size:13.5px;font-weight:600;padding:11px 18px;border-radius:30px;z-index:99;opacity:0;transition:.25s;pointer-events:none;white-space:nowrap}
+  .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+  /* ===== LIGHTBOX (perbesar foto) ===== */
+  .lightbox{position:fixed;inset:0;background:rgba(6,20,27,.93);z-index:120;display:none;align-items:center;justify-content:center;padding:14px}
+  .lightbox.open{display:flex}
+  .lightbox img{max-width:100%;max-height:92vh;object-fit:contain;border-radius:8px}
+  .lightbox .close{position:absolute;top:12px;right:14px;background:rgba(255,255,255,.16);border:none;color:#fff;font-size:28px;width:46px;height:46px;border-radius:50%;cursor:pointer;line-height:1}
+</style>
+</head>
+<body>
+
+<div class="announce">🛡️ Usaha resmi berizin (SIUP &amp; TDP) • Harga eceran &amp; partai transparan • Kirim se-Indonesia</div>
+
+<header class="nav"><div class="wrap">
+  <a class="brand" href="#atas">
+    <span class="mark"><svg class="logo-nav" viewBox="0 0 104 136" role="img" aria-label="Logo Sumber Makmur"><ellipse cx="52" cy="68" rx="47" ry="63" fill="none" stroke="#cf4a42" stroke-width="3.6"/><text x="52" y="47" text-anchor="middle" font-family="Georgia,&#39;Times New Roman&#39;,serif" font-size="37" font-weight="700" fill="#cf4a42">S</text><g fill="#cf4a42"><rect x="25" y="57" width="4" height="9"/><rect x="38" y="54" width="4" height="12"/><rect x="62" y="54" width="4" height="12"/><rect x="75" y="57" width="4" height="9"/><rect x="18" y="65" width="68" height="5"/><rect x="23" y="70" width="58" height="13" rx="1.5"/><rect x="20" y="83" width="8" height="9"/><rect x="76" y="83" width="8" height="9"/><rect x="16" y="90" width="72" height="5"/></g><g fill="#fff"><circle cx="33" cy="76.5" r="2.5"/><circle cx="42.5" cy="76.5" r="2.5"/><circle cx="52" cy="76.5" r="2.5"/><circle cx="61.5" cy="76.5" r="2.5"/><circle cx="71" cy="76.5" r="2.5"/></g><text x="52" y="126" text-anchor="middle" font-family="Georgia,&#39;Times New Roman&#39;,serif" font-size="37" font-weight="700" fill="#cf4a42">T</text></svg></span>
+    <span><b>SUMBER MAKMUR</b><span>Grosir Perlengkapan Pertanian — Jombang</span></span>
+  </a>
+  <div class="nav-cta">
+    <div class="cart-btn" onclick="bukaCart()">🛒<span class="count" id="cnt">0</span></div>
+    <a class="btn btn-wa" style="padding:12px 14px;font-size:14px" href="https://wa.me/6281359621888?text=Halo%20Sumber%20Makmur%2C%20saya%20mau%20tanya%20produk">💬 Chat</a>
+  </div>
+</div></header>
+
+<!-- HERO -->
+<div class="hero" id="atas"><div class="wrap">
+  <p class="eyebrow" style="color:#7fe0b0;margin-bottom:6px">Terpal • Waring • Paranet • Mulsa • Slang • Plastik</p>
+  <h1>Grosir Perlengkapan Pertanian, <em>Harga Jelas — Order Lewat WhatsApp</em></h1>
+  <p class="sub">Pilih produk, lihat harga eceran &amp; harga partai (grosir), masukkan keranjang — pesanan langsung tersusun rapi ke WhatsApp kami. Cocok untuk petani, pemilik toko &amp; penjual online.</p>
+  <div class="cta">
+    <a class="btn btn-wa" href="#produk">🛒 Lihat Produk &amp; Harga</a>
+    <a class="btn" style="background:rgba(255,255,255,.14);color:#fff;border:1.5px solid rgba(255,255,255,.4)" href="#panduan">📐 Panduan Ukuran</a>
+  </div>
+  <div class="trust">
+    <span>🛡️ Usaha resmi (SIUP &amp; TDP)</span><span>📦 Stok ready</span><span>📐 Panduan ukuran lengkap</span><span>🚚 Kirim se-Indonesia</span>
+  </div>
+</div></div>
+
+<div class="strip"><div class="wrap">
+  <div class="t"><span class="ic">💰</span><div><b>Harga Partai</b><span>Grosir lebih murah</span></div></div>
+  <div class="t"><span class="ic">📦</span><div><b>Stok Ready</b><span>Gudang besar</span></div></div>
+  <div class="t"><span class="ic">🛡️</span><div><b>Usaha Berizin</b><span>SIUP &amp; TDP</span></div></div>
+  <div class="t"><span class="ic">⚡</span><div><b>Respon Cepat</b><span>Di jam kerja</span></div></div>
+</div></div>
+
+<!-- KATALOG -->
+<section class="katalog" id="produk"><div class="wrap">
+  <p class="eyebrow">Katalog &amp; Harga</p>
+  <h2 class="sec">Produk Kami</h2>
+  <p class="lead">Pilih ukuran untuk melihat harga <b>eceran</b> &amp; <b>partai</b> (pembelian banyak/grosir). Tap foto kecil untuk ganti foto, tap foto besar untuk memperbesar.</p>
+  <div class="filter" id="filterbar"></div>
+  <div class="grid" id="grid"></div>
+  <p class="harga-note">🛈 Harga mengikuti daftar harga toko (pembaruan terakhir: Agustus 2026) &amp; dapat berubah sewaktu-waktu. Harga partai berlaku untuk pembelian jumlah banyak — konfirmasi via WhatsApp.</p>
+</div></section>
+
+<!-- PANDUAN -->
+<section class="panduan" id="panduan"><div class="wrap">
+  <p class="eyebrow" style="color:#8fdcc4">Panduan Memilih</p>
+  <h2 class="sec">Bingung pilih ketebalan?</h2>
+  <p class="lead">Panduan singkat membaca ukuran &amp; memilih ketebalan yang tepat sesuai kebutuhan Anda.</p>
+
+  <div class="rumus">
+    <b>Cara baca ukuran slang &amp; plastik:</b><br>
+    <code>lebar &times; tebal &times; panjang</code><br>
+    Contoh <code>20 &times; 020 &times; 50</code> = lebar <b>20 cm</b>, tebal <b>0,20 mm</b>, panjang <b>50 m</b>.<br>
+    Angka tebal <code>015</code> = 0,15 mm &nbsp;&bull;&nbsp; <code>030</code> = 0,30 mm. <b>Makin besar angkanya, makin tebal &amp; awet.</b>
+  </div>
+
+  <div class="pgrid">
+    <div class="pbox">
+      <h3>💧 Slang Diesel / Slang Plastik</h3>
+      <p class="psub">Panjang 50 m per pak &bull; foto asli dari toko &mdash; tap foto untuk memperbesar</p>
+      <table class="ptab">
+        <tr><th>Tebal</th><th>Ketahanan</th><th>Cocok untuk</th></tr>
+        <tr><td class="kode"><img class="gimg" id="g-sl015" alt="Foto ketebalan 015" onclick="bukaLb(this.src)"><span class="gcap">Foto asli</span>015<br><span class="mm">0,15 mm</span></td><td><span class="chip c-tipis">Tipis</span></td><td>Pemakaian ringan &amp; musiman, air tekanan rendah. Paling ekonomis.</td></tr>
+        <tr><td class="kode"><img class="gimg" id="g-sl020" alt="Foto ketebalan 020" onclick="bukaLb(this.src)"><span class="gcap">Foto asli</span>020<br><span class="mm">0,20 mm</span></td><td><span class="chip c-sedang">Sedang</span></td><td>Paling umum dipakai petani. Seimbang antara harga &amp; keawetan.</td></tr>
+        <tr><td class="kode"><img class="gimg" id="g-sl025" alt="Foto ketebalan 025" onclick="bukaLb(this.src)"><span class="gcap">Foto asli</span>025<br><span class="mm">0,25 mm</span></td><td><span class="chip c-tebal">Tebal</span></td><td>Pemakaian rutin, jalur air lebih panjang atau sering dipindah.</td></tr>
+        <tr><td class="kode"><img class="gimg" id="g-sl030" alt="Foto ketebalan 030" onclick="bukaLb(this.src)"><span class="gcap">Foto asli</span>030<br><span class="mm">0,30 mm</span></td><td><span class="chip c-tebal">Paling tebal</span></td><td>Pemakaian berat &amp; jangka panjang, medan kasar/berbatu.</td></tr>
+      </table>
+      <p class="psub" style="margin:12px 0 0">📏 <b>Pilih lebar (8&ndash;35 cm)</b> sesuai debit pompa &mdash; makin lebar, makin besar volume air yang dialirkan.</p>
+    </div>
+
+    <div class="pbox">
+      <h3>🌿 Paranet (Jaring Peneduh)</h3>
+      <p class="psub">Rol 3 m &times; 100 m &bull; foto asli dari toko &mdash; tap foto untuk memperbesar</p>
+      <table class="ptab">
+        <tr><th>Jenis</th><th>Naungan</th><th>Cocok untuk</th></tr>
+        <tr><td class="kode"><img class="gimg" id="g-pn65" alt="Foto paranet 65%" onclick="bukaLb(this.src)"><span class="gcap">Foto asli</span>Rajut Hitam<br><span class="mm">65%</span></td><td><span class="chip c-tipis">Paling terang</span></td><td>Tanaman yang masih butuh banyak cahaya &mdash; sayuran buah, pembibitan tahap lanjut.</td></tr>
+        <tr><td class="kode"><img class="gimg" id="g-pn75" alt="Foto paranet 75%" onclick="bukaLb(this.src)"><span class="gcap">Foto asli</span>Paranet<br><span class="mm">75%</span></td><td><span class="chip c-sedang">Sedang</span></td><td>Paling serbaguna &mdash; green house umum, sayuran daun, naungan pekarangan.</td></tr>
+        <tr><td class="kode"><img class="gimg" id="g-pn85" alt="Foto paranet 85%" onclick="bukaLb(this.src)"><span class="gcap">Foto asli</span>Rajut Putih<br><span class="mm">85%</span></td><td><span class="chip c-tebal">Paling rapat</span></td><td>Naungan berat &mdash; bibit muda sensitif, tanaman hias teduh, area istirahat.</td></tr>
+      </table>
+      <p class="psub" style="margin:12px 0 0">ℹ️ Makin tinggi persentase = makin rapat = makin teduh. Tersedia juga <b>eceran per meter</b>.</p>
+    </div>
+
+    <div class="pbox">
+      <h3>🧵 Plastik Tutup</h3>
+      <p class="psub">Panjang 25 m per pak &bull; lebar 100, 120, 150 &amp; 200 cm</p>
+      <table class="ptab">
+        <tr><th>Tebal</th><th>Ketahanan</th><th>Cocok untuk</th></tr>
+        <tr><td class="kode">0.05 &ndash; 0.08</td><td><span class="chip c-tipis">Tipis</span></td><td>Penutup sementara, sungkup ringan, alas kerja.</td></tr>
+        <tr><td class="kode">0.10 &ndash; 0.15</td><td><span class="chip c-sedang">Sedang</span></td><td>Pemakaian umum &mdash; penutup barang &amp; sungkup tanaman.</td></tr>
+        <tr><td class="kode">0.20 &ndash; 0.35</td><td><span class="chip c-tebal">Tebal</span></td><td>Tahan lama di luar ruangan, penutup berat, alas ringan.</td></tr>
+      </table>
+      <p class="psub" style="margin:12px 0 0">🔵 Tersedia warna <b>putih (bening)</b> &amp; <b>biru</b>.</p>
+    </div>
+
+    <div class="pbox">
+      <h3>🟦 Terpal &mdash; Beda Tipe</h3>
+      <p class="psub">Makin tinggi kode tipe, makin tebal &amp; awet</p>
+      <table class="ptab">
+        <tr><th>Tipe</th><th>Ketahanan</th><th>Cocok untuk</th></tr>
+        <tr><td class="kode">A3 Gajah</td><td><span class="chip c-tipis">Ekonomis</span></td><td>Penutup &amp; alas serbaguna, pemakaian ringan.</td></tr>
+        <tr><td class="kode">A5 Lengkeng<br>A5 Korea</td><td><span class="chip c-sedang">Sedang</span></td><td>Paling laris &mdash; kolam terpal, jemuran gabah, penutup panen.</td></tr>
+        <tr><td class="kode">A8 Badak</td><td><span class="chip c-tebal">Tebal</span></td><td>Pemakaian berat &amp; sering dibongkar-pasang.</td></tr>
+        <tr><td class="kode">A10 Korea</td><td><span class="chip c-tebal">Paling tebal</span></td><td>Kolam jangka panjang, kena panas-hujan terus-menerus.</td></tr>
+      </table>
+      <p class="psub" style="margin:12px 0 0">📷 Foto perbandingan ketebalan ada di galeri tiap produk.</p>
+    </div>
+  </div>
+
+  <p class="lead" style="margin-top:18px;font-size:13.5px">💬 Masih ragu memilih? <a href="https://wa.me/6281359621888?text=Halo%2C%20saya%20mau%20tanya%20rekomendasi%20ketebalan%20yang%20cocok" style="color:#ffe08a;font-weight:800">Tanya kami via WhatsApp</a> &mdash; sebutkan kebutuhan Anda, kami bantu pilihkan.</p>
+</div></section>
+
+<!-- CARA BELI -->
+<section class="skema" id="skema"><div class="wrap">
+  <p class="eyebrow">Cara Beli</p>
+  <h2 class="sec">3 cara mudah membeli</h2>
+  <div class="cards">
+    <div class="k utama"><div class="n">🛒</div><h3>Keranjang WhatsApp</h3><p>Pilih produk &amp; ukuran, masukkan keranjang, tekan checkout — pesanan otomatis terkirim rapi ke WhatsApp kami.</p><a class="btn btn-wa" href="#produk">Mulai Belanja</a></div>
+    <div class="k"><div class="n">📐</div><h3>Belum yakin ukuran?</h3><p>Lihat panduan memilih ketebalan slang, plastik, paranet &amp; terpal sebelum memesan.</p><a class="btn btn-emas" href="#panduan">Buka Panduan</a></div>
+    <div class="k"><div class="n">🏪</div><h3>Datang ke Toko</h3><p>Jl. Prof. Buya Hamka No.23, Jombang. Senin–Sabtu 09.00–18.00 WIB.</p><a class="btn btn-teal" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Toko+Sumber+Makmur+Jl.+Prof.+Buya+Hamka+23+Jombang">🗺️ Lihat Peta</a></div>
+  </div>
+</div></section>
+
+<!-- FAQ -->
+<section class="faq" id="faq"><div class="wrap">
+  <p class="eyebrow">FAQ</p>
+  <h2 class="sec">Sering ditanyakan</h2>
+  <div style="margin-top:14px">
+    <details open><summary>Apa beda harga eceran dan harga partai?</summary><p>Harga eceran untuk pembelian satuan. Harga partai untuk pembelian jumlah banyak (grosir). Jumlah minimal untuk harga partai dikonfirmasi via WhatsApp.</p></details>
+    <details><summary>Bisa kirim ke luar kota?</summary><p>Bisa, ke seluruh Indonesia via ekspedisi. Ongkir sesuai tujuan &amp; berat/volume — kami hitungkan saat konfirmasi.</p></details>
+    <details><summary>Bagaimana pembayarannya?</summary><p>Transfer bank atau tunai di toko. Detail diinformasikan saat konfirmasi pesanan di WhatsApp.</p></details>
+    <details><summary>Ukuran slang &amp; plastik itu artinya apa?</summary><p>Format ukuran = <b>lebar × tebal × panjang</b>. Contoh slang diesel 15 × 015 × 50 artinya lebar 15 cm, tebal 0,15 mm, panjang 50 m. Plastik tutup 120 × 0.10 × 25 artinya lebar 120 cm, tebal 0,10 mm, panjang 25 m. Lihat <a href="#panduan" style="color:#0f6e7a;font-weight:700">Panduan Memilih</a> untuk bantuan menentukan ketebalan.</p></details>
+  </div>
+</div></section>
+
+<!-- KONTAK -->
+<section class="kontak" id="kontak"><div class="wrap">
+  <p class="eyebrow">Kontak &amp; Lokasi</p>
+  <h2 class="sec">Hubungi kami</h2>
+  <div style="margin-top:10px">
+    <div class="baris"><div class="ic">📍</div><div><b>Alamat</b>Jl. Prof. Buya Hamka No.23, Jombang, Kec. Jombang, Kab. Jombang, Jawa Timur 61415</div></div>
+    <div class="baris"><div class="ic">💬</div><div><b>WhatsApp / Telepon</b><a href="https://wa.me/6281359621888">0813-5962-1888</a></div></div>
+    <div class="baris"><div class="ic">🕗</div><div><b>Jam Buka</b>Senin – Sabtu 09.00 – 18.00 WIB • Minggu tutup</div></div>
+  </div>
+  <a class="btn btn-teal peta" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Toko+Sumber+Makmur+Jl.+Prof.+Buya+Hamka+23+Jombang">🗺️ Buka di Google Maps</a>
+</div></section>
+
+<footer>
+  <svg class="logo-ft" viewBox="0 0 104 136" role="img" aria-label="Logo Sumber Makmur"><ellipse cx="52" cy="68" rx="47" ry="63" fill="none" stroke="#cf4a42" stroke-width="3.6"/><text x="52" y="47" text-anchor="middle" font-family="Georgia,&#39;Times New Roman&#39;,serif" font-size="37" font-weight="700" fill="#cf4a42">S</text><g fill="#cf4a42"><rect x="25" y="57" width="4" height="9"/><rect x="38" y="54" width="4" height="12"/><rect x="62" y="54" width="4" height="12"/><rect x="75" y="57" width="4" height="9"/><rect x="18" y="65" width="68" height="5"/><rect x="23" y="70" width="58" height="13" rx="1.5"/><rect x="20" y="83" width="8" height="9"/><rect x="76" y="83" width="8" height="9"/><rect x="16" y="90" width="72" height="5"/></g><g fill="#fff"><circle cx="33" cy="76.5" r="2.5"/><circle cx="42.5" cy="76.5" r="2.5"/><circle cx="52" cy="76.5" r="2.5"/><circle cx="61.5" cy="76.5" r="2.5"/><circle cx="71" cy="76.5" r="2.5"/></g><text x="52" y="126" text-anchor="middle" font-family="Georgia,&#39;Times New Roman&#39;,serif" font-size="37" font-weight="700" fill="#cf4a42">T</text></svg>
+  <b>SUMBER MAKMUR</b><br>
+  Grosir Perlengkapan Pertanian — Jombang, Jawa Timur<br>
+  WhatsApp: <a href="https://wa.me/6281359621888">0813-5962-1888</a><br>
+  <span style="font-size:11.5px;opacity:.8">© 2026 Sumber Makmur. Seluruh hak cipta dilindungi.</span>
+</footer>
+
+<!-- CART -->
+<div class="overlay" id="ov" onclick="tutupCart()"></div>
+<aside class="drawer" id="drawer">
+  <div class="head"><b>🛒 Keranjang</b><button onclick="tutupCart()" aria-label="Tutup">×</button></div>
+  <div class="items" id="citems"></div>
+  <div class="foot">
+    <div class="tot"><span>Total (harga eceran)</span><b id="total">Rp0</b></div>
+    <p class="note">*Belum termasuk ongkir. Beli banyak? Harga partai kami hitungkan saat konfirmasi via WhatsApp.</p>
+    <button class="btn btn-wa" onclick="checkout()">💬 Checkout via WhatsApp</button>
+  </div>
+</aside>
+
+<a class="wa-fab" href="https://wa.me/6281359621888?text=Halo%20Sumber%20Makmur%2C%20saya%20mau%20tanya%20produk">💬<span>Chat kami<small>Dibalas cepat</small></span></a>
+<div class="toast" id="toast">✔ Masuk keranjang</div>
+<div class="lightbox" id="lb" onclick="tutupLb()"><button class="close" aria-label="Tutup">×</button><img id="lb-img" src="" alt="Foto produk"></div>
+
+<script>
+/* ================= DATA PRODUK =================
+   v: [label, hargaEceran, hargaPartai]  (null = tidak ada)   */
+var PRODUCTS=[
+ {
+  id:"waring", cat:"jaring", unit:"rol",
+  nama:"Waring",
+  desc:"Waring hitam lebar 1,2 m — untuk pagar, keramba & sortir hasil. Bisa beli eceran per meter.",
+  // ---- UKURAN & HARGA: [ 'nama ukuran', harga eceran, harga partai ] ----
+  v:[
+    ["100 m (lebar 1,2 m)",                250000,    220000],
+    ["50 m (lebar 1,2 m)",                 125000,    110000],
+    ["25 m (lebar 1,2 m)",                  62500,     55000],
+    ["Eceran per meter",                     4000,      null],
+  ]
+ },
+ {
+  id:"ptutup", cat:"plastik", unit:"pak",
+  nama:"Plastik Tutup",
+  desc:"Plastik tutup cap Lengkeng, panjang 25 m. Pilih lebar, ketebalan, lalu warna.",
+  ax:[["Lebar", "cm", ["100", "120", "150", "200"]], ["Tebal", "mm", ["0.05", "0.08", "0.10", "0.15", "0.20", "0.25", "0.30", "0.35"]], ["Warna", "", ["Putih", "Biru"]]],
+  lbl:"{0} × {1} × 25 m — {2}",
+  // ---- HARGA: 'pilihan1|pilihan2|pilihan3': [ eceran, partai ] ----
+  m:{
+    "100|0.05|Putih":          [    48000,     40500],
+    "100|0.08|Putih":          [   122000,    105000],
+    "100|0.10|Putih":          [   145000,    125000],
+    "100|0.20|Putih":          [   210000,    181000],
+    "100|0.30|Putih":          [   295000,    252000],
+    "100|0.30|Biru":           [   305000,    263000],
+    "120|0.05|Putih":          [   100000,     84000],
+    "120|0.05|Biru":           [   105000,     89000],
+    "120|0.08|Putih":          [   145000,    125000],
+    "120|0.08|Biru":           [   150000,    130000],
+    "120|0.10|Putih":          [   175000,    151000],
+    "120|0.10|Biru":           [   180000,    156000],
+    "120|0.15|Putih":          [   235000,    200000],
+    "120|0.15|Biru":           [   240000,    205000],
+    "120|0.20|Putih":          [   305000,    252000],
+    "120|0.20|Biru":           [   310000,    257000],
+    "120|0.25|Putih":          [   335000,    268000],
+    "120|0.30|Putih":          [   385000,    333000],
+    "120|0.30|Biru":           [   400000,    347000],
+    "120|0.35|Putih":          [   440000,    380000],
+    "120|0.35|Biru":           [   460000,    395000],
+    "150|0.05|Putih":          [   120000,    102000],
+    "150|0.05|Biru":           [   125000,    107000],
+    "150|0.08|Putih":          [   175000,    151000],
+    "150|0.08|Biru":           [   180000,    156000],
+    "150|0.10|Putih":          [   235000,    200000],
+    "150|0.10|Biru":           [   240000,    205000],
+    "150|0.15|Putih":          [   305000,    252000],
+    "150|0.15|Biru":           [   310000,    257000],
+    "150|0.20|Putih":          [   345000,    284000],
+    "150|0.20|Biru":           [   355000,    294000],
+    "200|0.20|Putih":          [   500000,    420000],
+    "200|0.20|Biru":           [   510000,    430000],
+  }
+ },
+ {
+  id:"sdiesel", cat:"selang", unit:"pak",
+  nama:"Slang Diesel",
+  desc:"Selang plastik diesel cap Lengkeng, panjang 50 m. Pilih ketebalan, lebar, lalu warna.",
+  ax:[["Tebal", "mm", ["015", "020", "025", "030"]], ["Lebar", "cm", ["8", "10", "12", "15", "20", "25", "30", "35"]], ["Warna", "", ["Putih", "Biru", "Putih/Hitam"]]],
+  lbl:"{1} × {0} × 50 m — {2}",
+  // ---- HARGA: 'pilihan1|pilihan2|pilihan3': [ eceran, partai ] ----
+  m:{
+    "015|8|Putih":             [    50000,     35000],
+    "015|10|Putih":            [    60000,     46000],
+    "015|12|Putih":            [    75000,     57000],
+    "015|15|Putih":            [    80000,     66000],
+    "015|20|Putih":            [    95000,     79000],
+    "015|25|Putih":            [   120000,    101000],
+    "015|30|Putih":            [   135000,    116000],
+    "015|15|Biru":             [    85000,     70000],
+    "015|20|Biru":             [   105000,     88000],
+    "015|25|Biru":             [   130000,    109000],
+    "015|30|Biru":             [   145000,    124000],
+    "020|10|Putih":            [    65000,     51000],
+    "020|12|Putih":            [    85000,     70000],
+    "020|15|Putih":            [    95000,     81000],
+    "020|20|Putih":            [   120000,    104000],
+    "020|25|Putih":            [   145000,    124000],
+    "020|30|Putih":            [   168000,    145000],
+    "020|15|Biru":             [   100000,     84000],
+    "020|20|Biru":             [   130000,    111000],
+    "020|25|Biru":             [   155000,    132000],
+    "020|30|Biru":             [   180000,    151000],
+    "025|20|Putih":            [   145000,    119000],
+    "025|25|Putih":            [   175000,    145000],
+    "025|35|Putih":            [   200000,    163000],
+    "030|8|Putih/Hitam":       [   100000,     81000],
+    "030|10|Putih/Hitam":      [   115000,     93000],
+    "030|12|Putih/Hitam":      [   125000,    101000],
+    "030|15|Putih/Hitam":      [   135000,    109000],
+    "030|20|Putih/Hitam":      [   165000,    136000],
+    "030|25|Putih/Hitam":      [   205000,    168000],
+    "030|30|Putih/Hitam":      [   240000,    197000],
+  }
+ },
+ {
+  id:"ta3", cat:"terpal", unit:"lembar",
+  nama:"Terpal A3 Gajah",
+  desc:"Terpal plastik cap Gajah tipe A3 — ekonomis untuk penutup, alas & kolam.",
+  // ---- UKURAN & HARGA: [ 'nama ukuran', harga eceran, harga partai ] ----
+  v:[
+    ["2 × 3 m",                             45000,     34200],
+    ["3 × 4 m",                             90000,     68400],
+    ["3 × 5 m",                            116000,     85500],
+    ["4 × 5 m",                            150000,    114000],
+    ["4 × 6 m",                            190000,    136800],
+    ["4 × 7 m",                            210000,    159600],
+    ["5 × 6 m",                            225000,    171000],
+    ["5 × 7 m",                            265000,    199500],
+    ["6 × 8 m",                            360000,    273600],
+  ]
+ },
+ {
+  id:"ta5l", cat:"terpal", unit:"lembar",
+  nama:"Terpal A5 Lengkeng",
+  desc:"Terpal cap Lengkeng tipe A5 — lebih tebal, favorit untuk kolam terpal & jemuran hasil tani.",
+  // ---- UKURAN & HARGA: [ 'nama ukuran', harga eceran, harga partai ] ----
+  v:[
+    ["2 × 3 m",                             55000,     40200],
+    ["3 × 4 m",                            110000,     80400],
+    ["3 × 5 m",                            135000,    100500],
+    ["4 × 5 m",                            180000,    134000],
+    ["4 × 6 m",                            220000,    160800],
+    ["4 × 7 m",                            255000,    187600],
+    ["5 × 6 m",                            270000,    201000],
+    ["5 × 7 m",                            315000,    234500],
+    ["6 × 8 m",                            440000,    321600],
+    ["6 × 10 m",                           540000,    402000],
+    ["8 × 10 m",                           720000,    536000],
+  ]
+ },
+ {
+  id:"ta5k", cat:"terpal", unit:"lembar",
+  nama:"Terpal A5 Korea",
+  desc:"Terpal Korea biru-merah tipe A5 — kuat, tahan air, ukuran lengkap sampai 8×12 m.",
+  // ---- UKURAN & HARGA: [ 'nama ukuran', harga eceran, harga partai ] ----
+  v:[
+    ["2 × 3 m",                             70000,     43800],
+    ["3 × 3 m",                            100000,     65700],
+    ["3 × 4 m",                            132000,     87600],
+    ["3 × 5 m",                            165000,    109500],
+    ["4 × 5 m",                            220000,    146000],
+    ["4 × 6 m",                            265000,    175200],
+    ["4 × 7 m",                            310000,    204400],
+    ["5 × 6 m",                            330000,    219000],
+    ["5 × 7 m",                            385000,    255500],
+    ["6 × 8 m",                            530000,    350400],
+    ["6 × 10 m",                           660000,    438000],
+    ["6 × 12 m",                           800000,    525600],
+    ["8 × 10 m",                           880000,    584000],
+    ["8 × 12 m",                          1050000,    700800],
+  ]
+ },
+ {
+  id:"ta8", cat:"terpal", unit:"lembar",
+  nama:"Terpal A8 Badak",
+  desc:"Terpal cap Badak tipe A8 — tebal & awet untuk pemakaian berat.",
+  // ---- UKURAN & HARGA: [ 'nama ukuran', harga eceran, harga partai ] ----
+  v:[
+    ["2 × 3 m",                             80000,     48000],
+    ["3 × 4 m",                            155000,     96000],
+    ["3 × 5 m",                            195000,    120000],
+    ["4 × 5 m",                            260000,    160000],
+    ["4 × 6 m",                            315000,    192000],
+    ["4 × 7 m",                            365000,    224000],
+    ["5 × 6 m",                            390000,    240000],
+    ["5 × 7 m",                            455000,    280000],
+    ["6 × 8 m",                            625000,    384000],
+  ]
+ },
+ {
+  id:"ta10", cat:"terpal", unit:"lembar",
+  nama:"Terpal A10 Korea",
+  desc:"Terpal Korea tipe A10 — paling tebal, untuk kolam & proyek jangka panjang.",
+  // ---- UKURAN & HARGA: [ 'nama ukuran', harga eceran, harga partai ] ----
+  v:[
+    ["2 × 3 m",                             90000,     58200],
+    ["3 × 4 m",                            180000,    116400],
+    ["3 × 5 m",                            225000,    145500],
+    ["4 × 5 m",                            300000,    194000],
+    ["4 × 6 m",                            360000,    232800],
+    ["4 × 7 m",                            420000,    271600],
+    ["5 × 6 m",                            450000,    291000],
+    ["5 × 7 m",                            525000,    339500],
+    ["6 × 8 m",                            720000,    465600],
+  ]
+ },
+ {
+  id:"waringrk", cat:"jaring", unit:"rol",
+  nama:"Waring RK",
+  desc:"Waring RK anti-geser kualitas super (cap Lengkeng) — lebih rapat & kuat.",
+  // ---- UKURAN & HARGA: [ 'nama ukuran', harga eceran, harga partai ] ----
+  v:[
+    ["RK 100 m (lebar 1,2 m)",             450000,    400000],
+    ["RK 50 m (lebar 1,2 m)",              240000,    200000],
+    ["RK 25 m (lebar 1,2 m)",              120000,    100000],
+  ]
+ },
+ {
+  id:"paranet", cat:"jaring", unit:"rol",
+  nama:"Paranet",
+  desc:"Jaring peneduh rol 3 × 100 m — untuk green house, pembibitan & naungan. Bisa eceran per meter.",
+  // ---- UKURAN & HARGA: [ 'nama ukuran', harga eceran, harga partai ] ----
+  v:[
+    ["75%  (rol 3×100 m)",                1000000,      null],
+    ["Rajut Hitam 65% (rol 3×100 m)",      900000,      null],
+    ["Rajut Putih 85% (rol 3×100 m)",     1100000,      null],
+    ["Eceran 75% per meter",                15000,      null],
+    ["Eceran rajutan 85% per meter",        18000,      null],
+  ]
+ },
+ {
+  id:"kasa", cat:"jaring", unit:"rol",
+  nama:"Kasa Hijau / Kasa Putih",
+  desc:"Kasa halus 1 m × 50 m — penutup & pelindung tanaman dari serangga.",
+  // ---- UKURAN & HARGA: [ 'nama ukuran', harga eceran, harga partai ] ----
+  v:[
+    ["Hijau 1 m × 50 m",                   250000,      null],
+    ["Putih 1 m × 50 m",                   250000,      null],
+  ]
+ },
+ {
+  id:"polinet", cat:"jaring", unit:"rol",
+  nama:"Polinet",
+  desc:"Jaring polinet biru 1,3 m × 100 m — serbaguna untuk pagar & pengaman.",
+  // ---- UKURAN & HARGA: [ 'nama ukuran', harga eceran, harga partai ] ----
+  v:[
+    ["1,3 m × 100 m",                      460000,      null],
+  ]
+ },
+ {
+  id:"kawatram", cat:"jaring", unit:"rol",
+  nama:"Kawat Ram Plastik",
+  desc:"Ram plastik hijau/hitam — pagar kandang, kurungan ayam & pengaman taman.",
+  // ---- UKURAN & HARGA: [ 'nama ukuran', harga eceran, harga partai ] ----
+  v:[
+    ["Per rol",                            700000,      null],
+  ]
+ },
+ {
+  id:"mulsa", cat:"plastik", unit:"",
+  nama:"Mulsa Hitam Perak",
+  desc:"Plastik mulsa MPHP untuk bedengan cabai, tomat & hortikultura.",
+  // ---- UKURAN & HARGA: [ 'nama ukuran', harga eceran, harga partai ] ----
+  v:[
+    ["1 kg",                                35000,     32000],
+    ["Rol 10 kg",                          350000,    320000],
+  ]
+ },
+ {
+  id:"sdrip", cat:"selang", unit:"rol",
+  nama:"Slang Drip",
+  desc:"Selang irigasi tetes — penyiraman hemat air & merata untuk lahan.",
+  // ---- UKURAN & HARGA: [ 'nama ukuran', harga eceran, harga partai ] ----
+  v:[
+    ["4 × 100 m",                           75000,     60000],
+    ["4 × 200 m",                          150000,    120000],
+  ]
+ }
+];
+
+var ORDER=["waring", "ptutup", "sdiesel", "ta3", "ta5l", "ta5k", "ta8", "ta10", "waringrk", "paranet", "kasa", "polinet", "kawatram", "mulsa", "sdrip"];
+PRODUCTS.sort(function(a,b){return ORDER.indexOf(a.id)-ORDER.indexOf(b.id)});
+
+var CATS=[["all", "Semua"], ["terpal", "Terpal"], ["jaring", "Waring & Jaring"], ["plastik", "Plastik & Mulsa"], ["selang", "Slang"]];
+
+/* ================= FOTO PRODUK (diinjeksi otomatis) ================= */
+var IMGDATA={"waring": ["images/waring-1.jpg", "images/waring-2.jpg", "images/waring-3.jpg", "images/waring-4.jpg", "images/waring-5.jpg"], "ptutup": ["images/plastik-tutup-1.jpg", "images/plastik-tutup-2.jpg", "images/plastik-tutup-3.jpg", "images/plastik-tutup-4.jpg", "images/plastik-tutup-5.jpg", "images/plastik-tutup-6.jpg", "images/plastik-tutup-7.jpg", "images/plastik-tutup-8.jpg", "images/plastik-tutup-9.jpg", "images/plastik-tutup-10.jpg"], "sdiesel": ["images/slang-diesel-1.jpg", "images/slang-diesel-2.jpg", "images/slang-diesel-3.jpg", "images/slang-diesel-4.jpg", "images/slang-diesel-5.jpg", "images/slang-diesel-6.jpg", "images/slang-diesel-7.jpg"], "ta3": ["images/terpal-a3-gajah-1.jpg", "images/terpal-a3-gajah-2.jpg"], "ta5l": ["images/terpal-a5-lengkeng-1.jpg", "images/terpal-a5-lengkeng-2.jpg", "images/terpal-a5-lengkeng-3.jpg"], "ta5k": ["images/terpal-a5-korea-1.jpg", "images/terpal-a5-korea-2.jpg", "images/terpal-a5-korea-3.jpg"], "ta8": ["images/terpal-a8-badak-1.jpg", "images/terpal-a8-badak-2.jpg", "images/terpal-a8-badak-3.jpg"], "ta10": ["images/terpal-a10-korea-1.jpg", "images/terpal-a10-korea-2.jpg", "images/terpal-a10-korea-3.jpg"], "waringrk": ["images/waring-rk-1.jpg", "images/waring-rk-2.jpg", "images/waring-rk-3.jpg"], "paranet": ["images/paranet-1.jpg", "images/paranet-2.jpg", "images/paranet-3.jpg", "images/paranet-4.jpg"], "kasa": ["images/kasa-1.jpg", "images/kasa-2.jpg", "images/kasa-3.jpg"], "polinet": ["images/polinet-1.jpg", "images/polinet-2.jpg"], "kawatram": ["images/kawat-ram-1.jpg", "images/kawat-ram-2.jpg"], "mulsa": ["images/mulsa-1.jpg", "images/mulsa-2.jpg", "images/mulsa-3.jpg"], "sdrip": ["images/slang-drip-1.jpg", "images/slang-drip-2.jpg"]};
+var GUIDEIMG={"sl015": "images/panduan-slang-015.jpg", "sl020": "images/panduan-slang-020.jpg", "sl025": "images/panduan-slang-025.jpg", "sl030": "images/panduan-slang-030.jpg", "pn65": "images/panduan-paranet-65.jpg", "pn75": "images/panduan-paranet-75.jpg", "pn85": "images/panduan-paranet-85.jpg"};
+
+/* ================= RENDER ================= */
+function rupiah(n){return 'Rp'+n.toLocaleString('id-ID');}
+function flat(p){return p.v||[]}
+
+function optionsHTML(p){
+  return p.v.map(function(v,i){return '<option value="'+i+'">'+v[0]+'</option>'}).join('');
+}
+
+/* ---- pemilih varian bertingkat (produk dengan banyak ukuran) ---- */
+var SEL={};
+function nilaiValid(p,s,i){
+  var ada=[];
+  for(var k in p.m){
+    var bag=k.split('|'), cocok=true;
+    for(var j=0;j<i;j++){ if(bag[j]!==s[j]){cocok=false;break;} }
+    if(cocok && ada.indexOf(bag[i])<0) ada.push(bag[i]);
+  }
+  return p.ax[i][2].filter(function(v){return ada.indexOf(v)>-1});
+}
+function initSel(){
+  PRODUCTS.forEach(function(p){
+    if(!p.ax) return;
+    var s=[];
+    for(var i=0;i<p.ax.length;i++) s[i]=nilaiValid(p,s,i)[0];
+    SEL[p.id]=s;
+  });
+}
+function axHTML(p){
+  var s=SEL[p.id];
+  var baris=p.ax.map(function(a,i){
+    var ok=nilaiValid(p,s,i);
+    var chips=a[2].map(function(v){
+      var bisa=ok.indexOf(v)>-1, aktif=s[i]===v;
+      return '<button class="vchip'+(aktif?' on':'')+(bisa?'':' off')+'"'
+        +(bisa?' onclick="pilihAx(\''+p.id+'\','+i+',\''+v+'\')"':' disabled')
+        +'>'+v+'</button>';
+    }).join('');
+    return '<div class="axrow"><span class="axlab">'+a[0]+(a[1]?' ('+a[1]+')':'')+'</span><div class="chips">'+chips+'</div></div>';
+  }).join('');
+  return '<div class="axnow">Pilihan: <span>'+labelVar(p)+'</span></div><div class="axpick">'+baris+'</div>';
+}
+function pilihAx(id,i,v){
+  var p=getP(id), s=SEL[id];
+  s[i]=v;
+  for(var j=i+1;j<p.ax.length;j++){
+    var ok=nilaiValid(p,s,j);
+    if(ok.indexOf(s[j])<0) s[j]=ok[0];
+  }
+  document.getElementById('ax-'+id).innerHTML=axHTML(p);
+  upd(id);
+}
+function labelVar(p){
+  var s=SEL[p.id], t=p.lbl;
+  s.forEach(function(v,i){ t=t.split('{'+i+'}').join(v); });
+  return t;
+}
+function varSekarang(p){
+  if(p.v){
+    var i=+document.getElementById('v-'+p.id).value, v=p.v[i];
+    return {label:v[0],ecer:v[1],partai:v[2],key:'v'+i};
+  }
+  var s=SEL[p.id], k=s.join('|'), hh=p.m[k]||[null,null];
+  return {label:labelVar(p),ecer:hh[0],partai:hh[1],key:k};
+}
+
+function render(){
+  var bar=document.getElementById('filterbar');
+  bar.innerHTML=CATS.map(function(c,i){return '<button class="'+(i===0?'on':'')+'" onclick="filter(this,\''+c[0]+'\')">'+c[1]+'</button>'}).join('');
+  var g=document.getElementById('grid');
+  g.innerHTML=PRODUCTS.map(function(p){
+    var arr=IMGDATA[p.id]||[];
+    var foto=arr.length
+      ?'<img id="main-'+p.id+'" src="'+arr[0]+'" alt="'+p.nama+'" loading="lazy" onclick="bukaLb(this.src)">'+(arr.length>1?'<span class="nfoto">📷 '+arr.length+' foto</span>':'')
+      :'<div class="ph">'+(p.ph||'📦')+'</div>';
+    var thumbs=arr.length>1
+      ?'<div class="thumbs">'+arr.map(function(u,i){return '<img src="'+u+'" class="'+(i===0?'on':'')+'" onclick="swapImg(\''+p.id+'\','+i+',this)" loading="lazy" alt="">'}).join('')+'</div>'
+      :'';
+    return '<div class="p-card" data-cat="'+p.cat+'">'
+      +'<div class="foto">'+foto+'</div>'+thumbs
+      +'<div class="body"><h3>'+p.nama+'</h3><p class="desc">'+p.desc+'</p>'
+      +(p.ax?'<div id="ax-'+p.id+'">'+axHTML(p)+'</div>':'<select id="v-'+p.id+'" onchange="upd(\''+p.id+'\')">'+optionsHTML(p)+'</select>')
+      +'<div class="harga-row" id="h-'+p.id+'"></div>'
+      +'<div class="row"><div class="qty"><button onclick="q(\''+p.id+'\',-1)">−</button><input id="q-'+p.id+'" value="1" readonly><button onclick="q(\''+p.id+'\',1)">+</button></div>'
+      +'<button class="btn btn-teal add" onclick="add(\''+p.id+'\')">+ Keranjang</button></div>'
+      +'</div></div>';
+  }).join('');
+  PRODUCTS.forEach(function(p){upd(p.id)});
+}
+function swapImg(id,i,el){
+  document.getElementById('main-'+id).src=IMGDATA[id][i];
+  var t=el.parentNode.querySelectorAll('img');
+  for(var j=0;j<t.length;j++)t[j].classList.remove('on');
+  el.classList.add('on');
+}
+function bukaLb(src){document.getElementById('lb-img').src=src;document.getElementById('lb').classList.add('open');}
+function tutupLb(){document.getElementById('lb').classList.remove('open');}
+function getP(id){return PRODUCTS.find(function(p){return p.id===id})}
+function upd(id){
+  var p=getP(id), c=varSekarang(p), s='';
+  if(c.ecer!=null) s+='<div class="h-ecer"><small>Harga Eceran</small>'+rupiah(c.ecer)+'</div>';
+  if(c.partai!=null) s+='<div class="h-partai"><small>Harga Partai (grosir)</small>'+rupiah(c.partai)+'</div>';
+  document.getElementById('h-'+id).innerHTML=s;
+}
+function q(id,d){var el=document.getElementById('q-'+id);el.value=Math.max(1,parseInt(el.value)+d);}
+function filter(btn,f){
+  document.querySelectorAll('#filterbar button').forEach(function(b){b.classList.remove('on')});
+  btn.classList.add('on');
+  document.querySelectorAll('#grid .p-card').forEach(function(c){
+    c.style.display=(f==='all'||c.getAttribute('data-cat')===f)?'flex':'none';
+  });
+}
+
+/* ================= KERANJANG ================= */
+var cart=[];
+function add(id){
+  var p=getP(id), c=varSekarang(p);
+  var qty=parseInt(document.getElementById('q-'+id).value);
+  var harga=c.ecer!=null?c.ecer:c.partai;
+  var key=id+'|'+c.key;
+  var f=cart.find(function(x){return x.key===key});
+  if(f){f.qty+=qty;}else{cart.push({key:key,nama:p.nama,varian:c.label,harga:harga,qty:qty});}
+  renderCart(); toast();
+}
+function toast(){
+  var t=document.getElementById('toast');t.classList.add('show');
+  clearTimeout(t._h);t._h=setTimeout(function(){t.classList.remove('show')},1600);
+}
+function renderCart(){
+  var box=document.getElementById('citems');
+  document.getElementById('cnt').innerText=cart.reduce(function(a,c){return a+c.qty},0);
+  if(!cart.length){box.innerHTML='<div class="empty">Keranjang masih kosong.<br>Yuk pilih produk dulu 🌾</div>';document.getElementById('total').innerText='Rp0';return;}
+  var total=0;
+  box.innerHTML=cart.map(function(c,i){
+    total+=c.harga*c.qty;
+    return '<div class="citem"><div class="cinfo"><b>'+c.nama+'</b><small>'+c.varian+' • '+rupiah(c.harga)+'</small>'
+      +'<div class="cq"><button onclick="chg('+i+',-1)">−</button><span>'+c.qty+'</span><button onclick="chg('+i+',1)">+</button></div>'
+      +'<button class="rem" onclick="hapus('+i+')">Hapus</button></div>'
+      +'<div class="sub">'+rupiah(c.harga*c.qty)+'</div></div>';
+  }).join('');
+  document.getElementById('total').innerText=rupiah(total);
+}
+function chg(i,d){cart[i].qty+=d;if(cart[i].qty<1)cart.splice(i,1);renderCart();}
+function hapus(i){cart.splice(i,1);renderCart();}
+function bukaCart(){renderCart();document.getElementById('drawer').classList.add('open');document.getElementById('ov').classList.add('open');}
+function tutupCart(){document.getElementById('drawer').classList.remove('open');document.getElementById('ov').classList.remove('open');}
+function checkout(){
+  if(!cart.length){alert('Keranjang masih kosong.');return;}
+  var t='Halo Sumber Makmur, saya mau PESAN:\n\n', total=0;
+  cart.forEach(function(c,i){
+    total+=c.harga*c.qty;
+    t+=(i+1)+'. '+c.nama+' — '+c.varian+' x'+c.qty+' = '+rupiah(c.harga*c.qty)+'\n';
+  });
+  t+='\nTotal (harga eceran): '+rupiah(total)+'\n(belum termasuk ongkir)\n\nMohon konfirmasi ketersediaan, ongkir & harga partai bila memenuhi. Terima kasih.';
+  window.open('https://wa.me/6281359621888?text='+encodeURIComponent(t),'_blank');
+}
+function pasangFotoPanduan(){
+  for(var k in GUIDEIMG){
+    var el=document.getElementById('g-'+k);
+    if(el) el.src=GUIDEIMG[k];
+  }
+}
+initSel();
+render();
+pasangFotoPanduan();
+</script>
+</body>
+</html>
